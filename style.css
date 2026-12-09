@@ -1,0 +1,267 @@
+/* =================================
+   PENGATURAN DASAR
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFFFFF;
+    color: #24552D;
+}
+
+/* =================================
+   HEADER
+================================= */
+header {
+    background: #258B36;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #FFF176;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FFF176;
+}
+
+/* =================================
+   BERANDA
+================================= */
+.hero {
+    min-height: 500px;
+    background:
+    linear-gradient(
+        rgba(18,96,45,0.55),
+        rgba(18,96,45,0.55)
+    ),
+    url("lontong.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #FFF176;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: white;
+}
+
+/* =================================
+   TOMBOL
+================================= */
+.btn {
+    display: inline-block;
+    background: #FFD84D;
+    color: #155B2B;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #F4B923;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   TENTANG KAMI
+================================= */
+.tentang {
+    padding: 75px 8%;
+    text-align: center;
+    background: #EAF5C9;
+}
+
+.tentang h2 {
+    color: #17652E;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.tentang p {
+    max-width: 850px;
+    margin: 15px auto;
+    line-height: 2;
+    text-align: justify;
+    color: #365A31;
+}
+
+/* =================================
+   MENU
+================================= */
+.menu {
+    padding: 75px 8%;
+    text-align: center;
+    background: #DDF0A8;
+}
+
+.menu h2 {
+    color: #17652E;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.subjudul {
+    color: #55733D;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   KARTU MENU
+================================= */
+.menu-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 22px;
+    box-shadow: 0 5px 15px rgba(37,139,54,0.15);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(37,139,54,0.22);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    color: #17652E;
+    margin: 18px 10px;
+}
+
+.menu-card p {
+    color: #66745B;
+    padding: 0 15px;
+    line-height: 1.7;
+}
+
+.menu-card h4 {
+    color: #D39B16;
+    font-size: 21px;
+    margin-top: 18px;
+}
+
+/* =================================
+   KONTAK
+================================= */
+.kontak {
+    padding: 75px 8%;
+    text-align: center;
+    background: #EAF5C9;
+}
+
+.kontak h2 {
+    color: #17652E;
+    font-size: 32px;
+}
+
+.kontak p {
+    margin: 15px;
+    line-height: 1.7;
+    color: #365A31;
+}
+
+.kontak .btn {
+    margin-top: 20px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+footer {
+    background: #12602D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* =================================
+   TAMPILAN HP / RESPONSIVE
+================================= */
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+}
